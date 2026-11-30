@@ -12,7 +12,7 @@
 
 - 🎬 **Nov 2026.** [FrontierVideo](https://frontiervideo.github.io/) is out: the first code-to-video benchmark with fine-grained, object-level evaluation.
 
-#### Research
+#### Research interests
 
 - Recursive self-improvement (RSI): [Recursive Self-Improvement Agent by evolving its ontology](https://www.alphaxiv.org/abs/2611.rio-cloud-operations-ontology-evolution)
 - Data-centric LLMs: [FrontierVideo](https://frontiervideo.github.io/), [MLLM](https://dl.acm.org/doi/abs/10.1609/aaai.v40i46.41296) 

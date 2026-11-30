@@ -8,10 +8,16 @@
   <p>👋 <strong><a href="https://x.com/YinWU2001">Open to internship opportunities</a></strong></p>
 </div>
 
+#### News
+
+- **Nov 30, 2026.** [DeepSeek-Ducktor](https://github.com/HKUSTDial/DeepSeek-Ducktor) 0.2.4 is on [npm](https://www.npmjs.com/package/deepseek-ducktor).
+- **Nov 25, 2026.** [RIO](https://www.alphaxiv.org/abs/2611.rio-cloud-operations-ontology-evolution), a cloud operations agent that improves itself by evolving its ontology, is on alphaXiv.
+- **Nov 2026.** [FrontierVideo](https://frontiervideo.github.io/), a benchmark of coding agents for professional video production, is online as a preview.
+
 #### Research
 
-- Recursive self-improvement (RSI)
-- Data-centric LLMs
+- Recursive self-improvement (RSI): [RIO](https://www.alphaxiv.org/abs/2611.rio-cloud-operations-ontology-evolution)
+- Data-centric LLMs: [FrontierVideo](https://frontiervideo.github.io/), [oracle bone script recognition](https://dl.acm.org/doi/abs/10.1609/aaai.v40i46.41296) (AAAI 2026)
 
 #### Industry experience
 

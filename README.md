@@ -10,8 +10,6 @@
 
 #### News
 
-- **Nov 30, 2026.** [DeepSeek-Ducktor](https://github.com/HKUSTDial/DeepSeek-Ducktor) 0.2.4 is on [npm](https://www.npmjs.com/package/deepseek-ducktor).
-- **Nov 25, 2026.** [RIO](https://www.alphaxiv.org/abs/2611.rio-cloud-operations-ontology-evolution), a cloud operations agent that improves itself by evolving its ontology, is on alphaXiv.
 - **Nov 2026.** [FrontierVideo](https://frontiervideo.github.io/), a benchmark of coding agents for professional video production, is online as a preview.
 
 #### Research

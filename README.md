@@ -10,7 +10,7 @@
 
 #### News
 
-- **Nov 2026.** [FrontierVideo](https://frontiervideo.github.io/), a benchmark of coding agents for professional video production, is online as a preview.
+- 🎬 **Nov 2026.** [FrontierVideo](https://frontiervideo.github.io/) is out: the first code-to-video benchmark with fine-grained, object-level evaluation.
 
 #### Research
 

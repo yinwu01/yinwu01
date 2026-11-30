@@ -14,7 +14,7 @@
 
 #### Research interests
 
-- Recursive self-improvement (RSI): [Recursive Self-Improvement Agent by evolving its ontology](https://www.alphaxiv.org/abs/2611.rio-cloud-operations-ontology-evolution)
+- Recursive self-improvement (RSI): [RIO](https://www.alphaxiv.org/abs/2611.rio-cloud-operations-ontology-evolution)
 - Data-centric LLMs: [FrontierVideo](https://frontiervideo.github.io/), [MLLM](https://dl.acm.org/doi/abs/10.1609/aaai.v40i46.41296) 
 
 #### Industry experience
